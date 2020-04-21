@@ -44,3 +44,35 @@
 ***
 
 **Isi Dari File**
+1. app.module.ts
+![image](https://user-images.githubusercontent.com/62321065/79876702-91971a00-8415-11ea-86bc-c9606d78d76a.png)
+![image](https://user-images.githubusercontent.com/62321065/79876726-99ef5500-8415-11ea-9381-4fba079f1a33.png)
+2. app.component.html 
+![image](https://user-images.githubusercontent.com/62321065/79876951-dcb12d00-8415-11ea-862b-6301f6417713.png)
+![image](https://user-images.githubusercontent.com/62321065/79877002-e76bc200-8415-11ea-9738-6ac12d18d239.png)
+3. tambah-alamat.component.html
+![image](https://user-images.githubusercontent.com/62321065/79877143-1124e900-8416-11ea-9a5e-8887a4534a7b.png)
+![image](https://user-images.githubusercontent.com/62321065/79877161-17b36080-8416-11ea-805a-ae25073c1196.png)
+4. app.component.scss
+![image](https://user-images.githubusercontent.com/62321065/79877271-3f0a2d80-8416-11ea-98fb-5dbfca2849fd.png)
+5. app.component.ts
+![image](https://user-images.githubusercontent.com/62321065/79877375-5b0dcf00-8416-11ea-818f-a359d0e9a2b5.png)
+![image](https://user-images.githubusercontent.com/62321065/79877403-64973700-8416-11ea-879e-2d9cd7c93a13.png)
+![image](https://user-images.githubusercontent.com/62321065/79877427-695beb00-8416-11ea-97b3-0384742ad313.png)
+6. detail-alamat.component.html
+![image](https://user-images.githubusercontent.com/62321065/79877535-898baa00-8416-11ea-98c0-53d496b7f590.png)
+7. dialog-konfirmassi.component.html
+![image](https://user-images.githubusercontent.com/62321065/79877615-a3c58800-8416-11ea-8806-f1dcda1bf52d.png)
+8. dialog-konfirmasi.component.ts
+![image](https://user-images.githubusercontent.com/62321065/79877702-c5bf0a80-8416-11ea-8774-fedec2d1fde0.png)
+9. api.service.ts
+![image](https://user-images.githubusercontent.com/62321065/79877790-e25b4280-8416-11ea-83d1-39760eb13481.png)
+10. database.php
+![image](https://user-images.githubusercontent.com/62321065/79877950-0dde2d00-8417-11ea-8833-4292afb67c9e.png)
+11. Api.php
+![image](https://user-images.githubusercontent.com/62321065/79878054-2cdcbf00-8417-11ea-96b2-75fa932b3f85.png)
+![image](https://user-images.githubusercontent.com/62321065/79878069-31a17300-8417-11ea-876f-f42aa2239787.png)
+12. tambah-alamat.component.ts
+![image](https://user-images.githubusercontent.com/62321065/79878153-50076e80-8417-11ea-9491-f657c8b16635.png)
+13. detail-alamat.component.ts
+![image](https://user-images.githubusercontent.com/62321065/79878247-6b727980-8417-11ea-9c99-1d2fb77b4655.png)
